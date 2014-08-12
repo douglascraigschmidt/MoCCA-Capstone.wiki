@@ -32,8 +32,10 @@
 
 <li><b>How can students get help when they have questions about the Capstone project requirements?<b><p>
 
-As with the other MOOCs in the MoCCA Specialization, students can post questions about their project to project-specific sub-forums accessible from the Capstone course's online forum pages. The instructors and members of the MoCCA community will provide feedback on the questions as time permits. The course staff will endeavor to reply to thoughtful
-        technical questions or constructive suggestions for improving
+As with the other MOOCs in the MoCCA Specialization, students can post questions about their project to project-specific sub-forums accessible from the Capstone course's online forum pages. The instructors and members of the MoCCA community will provide feedback on the questions as time permits. There will also be periodic "Virtual Office Hours", as described in item #14 in the FAQ below. 
+
+<li><b>What are the policies for answering questions posted by students?<b><p>
+The course staff will endeavor to reply to thoughtful technical questions or constructive suggestions for improving
         the Capstone course. Often, the responses will point to other resources
         (such as this FAQ or to video lectures) so that students can
         learn the details of the solutions on their own, which is more
