@@ -12,10 +12,10 @@
 <li>	Apps must support at least one operation that is performed off the UI Thread in one or more background Threads or a Thread pool.
 <li>	There may also be additional project-specific requirements (e.g., required use of a particular project-specific API or service).
 </ul>
-    </li>
+    </li><p>
 
     <li><b>What are your expectations about students taking this Capstone?</b>
-To complete the Capstone project all students must have access to the following:
+<p>To complete the Capstone project all students must have access to the following:
 <ul>
 <li>	Screencast software (e.g., see http://mashable.com/2008/02/21/screencasting-video-tutorials). 
 <li>	For some projects, students may need to have a webcam or microphone.
