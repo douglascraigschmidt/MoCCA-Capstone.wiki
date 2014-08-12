@@ -195,4 +195,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 </p>
 </li>
 
+<li><b>How will student projects be publicized?</b>
+<p>
+Each student's project will be publicized in a Capstone gallery web site. We envision creating a web page template fashioned on existing app stores displaying key project information and an embedded video of the project. Instructors, students, and possibly the general public will be able to vote for their favorite projects.  We will use this information as input when determining prize awards, possibly in conjunction with participating companies.
   </ol> 
