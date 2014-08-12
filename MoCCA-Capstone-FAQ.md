@@ -1,25 +1,16 @@
 <OL>
 
-    <LI> <B> What are the course objectives?</b>
+    <LI> <B> What are the basic project requirements?</b>
 
-      <P>Upon completing this course, students should be able to:
-        <ul>
-          <li><p>Recognize the inherent and accidental
-    e        complexities involved with developing concurrent software that
-            communicates securely between processes and
-            threads.</p></li>
-          <li><p>Understand how pattern-oriented software
-            architecture and framework techniques can and cannot help to
-            alleviate these complexities.</p></li>
-          <li><p>Apply patterns and
-            frameworks to develop reusable and resilient concurrent
-            applications and services using the Java object-oriented
-            programming language and Android middleware.</p></li>
-          <li><p>Know
-            where to find additional sources of information on how to
-            program mobile applications and services on Android handheld
-            systems.</p></li>
-        </ul></P>
+      <P>Project solutions must support multiple users and should leverage services running remotely in the cloud. Each project's specification clearly outlines the app's intended high-level behavior, yet leaves substantial room for individual creativity. Students will therefore need to flesh out many important design and implementation details.  Basic requirements for all Capstone MOOC project specifications include the following:
+<ul>
+<li>	Apps must support multiple users via individual user accounts. At least one user facing operation must be available only to authenticated users.
+<li>	App implementations must comprise at least one instance of at least two of the following four fundamental Android components: Activity, BroadcastReceiver, Service and ContentProvider.
+<li>	Apps must interact with at least one remotely-hosted Java Spring-based service over the network via HTTP. 
+<li>	At runtime apps must allow users to navigate between at least three different user interface screens. e.g., a hypothetical email reader app might have multiple screens, such as (1) a ListView showing all emails, (2) a detail View showing a single email, (3) a compose view for creating new emails, and (4) a Settings view for providing information about the user's email account.
+<li>	Apps must use at least one advanced capability or API from the following list covered in the MoCCA Specialization: multimedia capture, multimedia playback, touch gestures, sensors, or animation. Experienced students are welcome to use other advanced capabilities not covered in the specialization, such as BlueTooth or Wifi-Direct networking, push notifications, or search. Moreover, projects that are specified by commercial organizations may require the use of additional organization-specific APIs or features not covered in the MoCCA Specialization. In these cases, relevant instructional material will be provided by the specifying organization. 
+<li>	Apps must support at least one operation that is performed off the UI Thread in one or more background Threads or a Thread pool.
+<li>	There may also be additional project-specific requirements (e.g., required use of a particular project-specific API or service).
     </li>
 
     <li><b>How does this MOOC compare/contrast with courses at
