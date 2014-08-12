@@ -24,113 +24,12 @@
 <li>	A non-public repository for developing their solution so they don’t violate the Coursera Code of Conduct by allowing other students to copy their solutions.
 </li>
 
-
-      <p>As mentioned in FAQ item #2 above, this MOOC is based on material we teach to
-        senior-level undergraduate students at Vanderbilt. This
-        material is intended for self-motivated students who
-        <ul>
-        <li> Know Java, Eclipse, and Git (or can learn them quickly on
-        their own) 
-        <li> Want to understand both the concepts and
-        practice of developing mobile software applications and services
-        <li> Are curious about how the Android software stack itself is designed and implemented
-        <li> Are willing/able to carefully read/follow the instructions in the course assignments and 
-        announcements. 
-        </ul><p>
-       Students who are just interested in vocational training (e.g., having an instructor walk through application code projects step-by-step and line-by-line in the Android development environment) may not find this MOOC suitable for their needs since our goal is to help students learn techniques and methods for finding solutions, not simply spoon-feeding the solutions . Moreover, this MOOC covers certain topics (especially patterns and frameworks for concurrency, communication, and security) associated with engineering quality mobile software development that may not be of interest to students who just want training on the Android APIs, so for those students we recommend others sources, such as
-        the <a href="http://www.youtube.com/playlist?list=PL2F07DBCDCC01493A">Android
-          Application Development Tutorials</a> on
-        YouTube. Likewise, students who don't have time/interest in following the instructions/announcements carefully are welcome to take this MOOC, but they will need to adjust their expectations since the course is not designed for them, due to factors discussed in item #36 below.<p>
-    </li>
-
-    <li> <b>What is the most effective way to learn material covered
-      in the course and to successfully complete the programming
-      assignments?</b>
-
-      <p>We recommend watching the videos multiple times, looking for
-        different levels of meaning in the diagrams and the
-        examples. It's particularly important to carefully watch all the
-        videos referenced in the programming assignment descriptions
-        since they provide many relevant tips and insights. Likewise, we
-        recommend reading the material pointed to by links in the
-        slides, as well as material from the (optional) recommended
-        reading. Naturally, participating in the online discussion forum
-        (and ideally, a meetup group if one is available in your area)
-        will help make the course material more engaging and
-        personalized. Additional discussions of the programming
-        assignment goals, requirements, and (ultimately) their solutions
-        will be covered in "Virtual Office Hours" (see the FAQ entry on
-        this topic below).</p>
-    </li>
-
-    <li> <b>Can students take this course if they have little/no prior
-      experience programming Android and/or Java in Eclipse?</b>
-
-      <p>Our course assumes that students are comfortable programming
-        in Java and have some experience programming Android apps in
-        Eclipse. If you don't have any Java programming background you
-        might consider taking the course <a
-        href="https://www.udemy.com/java-tutorial/">Java for Complete
-        Beginners</a>. Likewise, you might also benefit from the <a
-        href="https://www.coursera.org/course/androidapps101">Creative,
-        Serious and Playful Science of Android Apps</a> MOOC, which is
-        a novice-friendly introduction to computer science and
-        programming Android-apps for smart-phones and tablets. No
-        prior programming knowledge is necessary for that MOOC. We
-        also recommend that you take Professor Adam Porter's MOOC <a
-        href="https://www.coursera.org/course/android">Programming
-        Mobile Applications for Android Handheld Systems</a> since his
-        course provides important coverage of Android app programming
-        that will be useful in our course. We encourage you to apply
-        the <a
-        href="http://kircher-schwanninger.de/michael/publications/LazyAcquisition.pdf">Lazy
-        Acquisition</a> pattern in these MOOCs, i.e., watch the
-        videos, keep track of what you know understand, and then use
-        the resources available to you (e.g., via the web and the
-        discussion forums) to fill in the gaps in your knowledge. One
-        of the best things about MOOCs is that you can go through this
-        material at your own pace, and there's really no penalty for
-        retaking a MOOC if you struggle with it the first time
-        through!
-      </p>
-    </li>
-
-    <li><b>Why are there so many URL links embedded at the bottom of
-        the slides?</b>
-
-        <p>Many of the topics (especially concurrency,
-        inter-process communication, and application security) we
-        cover in this MOOC are very technically deep. Given our
-        limited time and resource constraints, we can't possibly
-        address all this material in a single MOOC. Yet many students
-        may benefit from learning more about these topics, either
-        during or after the MOOC. Therefore, when there's additional
-        pertinent information on a topic that we can't cover in our
-        videos, we provide links in the PDF versions of the slides
-        that students can download from the <a
-        href="https://class.coursera.org/posa-002/lecture">Video
-        Lectures</a> page or from the 2014 POSA MOOC <a
-        href="https://share.coursera.org/wiki/index.php/Posa-002:Main">wiki</a>
-        maintained by students. These links point to material on the
-        web so that students can read as their interests and time
-        permits. Following up on all the links is a rewarding, albeit
-        time consuming task.  In fact, we term these videos "<a
-        href="http://en.wikipedia.org/wiki/List_of_Middle-earth_food_and_drink#Lembas">Lembas</a>
-        Lectures" since a small dose of them can keep a student
-        nourished (intellectually) for hours! However, none of the
-        quizzes will involve questions related to this material, so
-        students can read them at their leisure. The videos in Section
-        0 are largely introductory, so feel free to watch them at an
-        accelerated rate of speed if you're willing to read all this
-        FAQ instead.</p>
-    </li>
-
     <li> <b>What is the course staff policy for monitoring and
       answering discussion forum threads and questions?</b>
 
       <p>The course staff will endeavor to reply to thoughtful
         technical questions or constructive suggestions for improving
-        the course. Often, the responses will point to other resources
+        the Capstone course. Often, the responses will point to other resources
         (such as this FAQ or to video lectures) so that students can
         learn the details of the solutions on their own, which is more
         effective pedagogically. Questions posted anonymously will 
@@ -147,90 +46,13 @@
       </p>
     </li>
 
-    <li> <b>How many and what types of programming assignments will
-      there be in this MOOC?</b>
+    
+    <li><b>Will there be a Verified Certificate for students
+        who complete this Capstone course?</b>
 
-      <P>We'll have a half-dozen or so
-        programming assignments in this MOOC. The first several
-        assignments will give students experience applying and
-        developing concurrency mechanisms (e.g., implement a simple
-        AtomicLong and a simple Semaphore using Java
-        ReentrantReadWriteLock, ReentrantLock, and
-        ConditionObject classes using the Java
-        console environment). The next several assignments will
-        involve applying and developing frameworks and
-        applications that use these frameworks (e.g., a multi-threaded
-        ping/pong Android application that will apply various GoF
-        patterns to develop a framework that will make it easy to port
-        the application between Android and console configurations in
-        Eclipse). One assignment will be an integrated project
-        that will give students experience applying security fixes to the
-        iRemember application that was introduced in
-        Professor Porter's MOOC on <a
-          href="http://www.coursera.org/course/android" title="Link:
-          http://www.coursera.org/course/android">Programming Mobile
-          Applications for Android Handheld Systems</a>. All the source
-        code examples and skeletons for the programming
-        assignments will be available in this <a
-          href="https://github.com/douglascraigschmidt/POSA-14/">GitHub
-          repository</a>.
-      </p>
-    </li>
-
-    <li> <b>How can students understand and learn the material in the
-        videos most effectively?</b>
-
-      <P>There is no one rate of speaking that's appropriate for all
-        students. For students whose native language is not
-        English--or for any students who find the rate at which the
-        material is presented in the videos too fast to comprehend--we
-        recommend that you decrease the rate at which you play the
-        videos to 0.8x or slower (naturally, for material that you're
-        already familiar with, you might want to increase the rate at
-        which the video plays!). If you need instructions on how to
-        change the rate of playback speed for YouTube videos please do
-        a google search for information about the browser that you're
-        using. Once the POSA MOOC starts you'll also be
-        able to download the videos and use the media player on your
-        computer to obtain fine-grained control over the playback
-        speed. The Coursera platform also provides English subtitles
-        for all the videos based on the scripts we used to record them
-        originally. Likewise, you can enable "captions" via the
-        YouTube player to view subtitles at my <a
-        href="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4tbiFYip6tDNIEBRUDyPQK&amp;feature=mh_lolz"
-        title="Link:
-        https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4tbiFYip6tDNIEBRUDyPQK&amp;feature=mh_lolz">YouTube
-        playlist</a>. In addition, downloading PDF versions of the
-        slides and reviewing them prior to watching the videos may aid
-        with comprehension. Finally, students might also consider
-        watching the videos multiple times, focusing on different
-        aspects of the material each time (e.g., listening to the
-        voice track, looking at the code and diagrams on the slides,
-        etc.). If you have time, you might also want to read the
-        material referenced by the links provided at the bottom of
-        many slides, which are listed on the 2014 POSA MOOC <a
-        href="https://share.coursera.org/wiki/index.php/Posa-002:Main">wiki</a>
-        maintained by students, as well as the <A HREF="https://share.coursera.org/wiki/index.php/Posa-002:Main#PDF_versions_of_course_videos_.28Please_help_complete_this_list.29:">book</A> version of the lectures.
-      </p>
-    </li>
-
-    <li><b>Will there be a Statement of Accomplishment for students
-        who complete this class?</b>
-
-      <p>Yes. Students who successfully complete the quizzes and
-        assignments in this class <u>prior to the completion of the
-        MOOC</u> will receive a Statement of Accomplishment signed by
-        the instructor.  There will be two levels of Statements of
-        Accomplishment: Normal Track and Distinction Track. The
-        difference between the work performed in each of these tracks
-        is covered at the Coursera website <a
-        href="https://class.coursera.org/posa-002/wiki/SoA">here</a>. You
-        needn't be in the Signature Track to get a Statement of
-        Accomplishment with Distinction, though you do need to be in
-        the Signature Track if you want to be eligible to take the
-        Capstone project course, as described in the next FAQ entry
-        below.
-      </p>
+      <p>Yes. Students who successfully complete the Capstone project in this course <u>prior to the completion of the
+        MOOC</u> will receive a Verified Certificate signed by
+        the instructors.  </p>
     </li> 
 
     <li> <b>Who is eligible to take the Capstone project course?</b>
@@ -261,262 +83,23 @@
       </p>
     </li> 
 
-    <li> <b>What is a "trans-institutional MOOC Specialization"?</b>
+ 
+   
+    <li><b>Can students use programming language [X] for the Capstone project?</b>
 
-      <p>This MOOC and two other MOOCs (<a
-        href="https://www.coursera.org/course/android" title="Link:
-        https://www.coursera.org/course/android">Programming Mobile
-        Applications for Android Handheld Systems</a> taught by <a
-        href="http://www.cs.umd.edu/~aporter">Professor Adam
-        Porter</a> from the University of Maryland and <a
-        href="http://www.coursera.org/course/mobilecloud" title="Link:
-        http://www.coursera.org/course/mobilecloud">Programming Cloud
-        Services for Android Handheld Systems</a> taught by Jules
-        White from Vanderbilt University) have been designed to
-        complement each other as part of the Coursera Specialization
-        on <a
-        href="https://www.coursera.org/specialization/mobilecloudcomputing/2"
-        title="Link:
-        https://www.coursera.org/specialization/mobilecloudcomputing/2">Mobile
-        Cloud Computing with Android</a>. In particular, the
-        programming assignments and the course project for all the
-        courses will be coordinated. Additional information on our
-        trans-institutional MOOC Specialization is available <a
-        href="http://www.youtube.com/watch?v=JSkvChTSanM" title="Link:
-        http://www.youtube.com/watch?v=JSkvChTSanM">here</a>.
-      </p>
-    </li>
-
-    <li> <b>Is it necessary to take Prof. Adam Porter MOOC prior to
-        the POSA MOOC or can students take the POSA MOOC without
-        taking his course?</b>
-
-      <p> It's not required to have taken Prof. Porter's MOOC on <a
-        href="https://www.coursera.org/course/android">Programming
-        Mobile Applications for Android Handheld Systems</a>. If you
-        just want to take some of the courses in this sequence--or
-        take them all in different order--you're certainly welcome to
-        do so, and you'll still learn a lot. You do need to be
-        familiar with the core Java and Android topics he covered in
-        his MOOC or you'll be lost (see FAQ item #5 about for
-        suggestions on what you'll need to know and how to learn
-        it). However, you needn't have done the integrative iRemember
-        application in his MOOC since the POSA MOOC will provide a
-        skeleton implementation of the iRemember project that focuses
-        on different aspects of the application (e.g., security features of Android), which won't require knowledge
-        of what was done in Prof. Porter's MOOC (which focuses on
-        user-facing features of Android).  Naturally, if you take all
-        the courses in this sequence in the order presented you'll
-        gain a deeper, end-to-end understanding of handheld systems,
-        their applications and services, as well as their integration
-        into the cloud.
-      </p>
-    </li>
-
-    <li> <b>When will the course material be made available each
-        week?</b>
-
-      <p>All the course material (e.g., video lectures, quizzes,
-        programming assignments, etc.), for each week will be made
-        available three days early (i.e., by Fridays) by 9am eastern
-        time (2pm UTC/GMT) so that students can watch and read the
-        material over the weekend prior to the beginning of the next
-        week.
-      </P>
-    </li> 
-    
-    <li>
-      <b>Is there a required textbook?</b>
-
-      <p>There is no required textbook, per se. There's lots of
-        information available in the videos, slides, and the URLs
-        mentioned in the slides that will help you learn the material
-        we cover in this class. For deeper mastery of the material,
-        however, please see the list of "recommended reading" on the
-        <a href="https://www.coursera.org/course/posa">POSA course
-        webpage</a> for a list of books that are closely related to
-        the topics of the course.
-      </p>
-    </li> 
-
-    <li><b>Where can students learn about how to configure their
-        Android and Java environment to run the examples and complete
-        the programming assignments?</b>
-
-      <P>The POSA MOOC will use the same Eclipse-based Android
-        development environment as Dr. Porter's earlier MOOC in this
-        Specialization on </a><a
-        href="https://www.coursera.org/course/android">Programming
-        Mobile Applications for Android Handheld Systems</a>,
-        Step-by-step instructions on how to setup an Android
-        development environment using Eclipse and Java are available
-        <a
-        href="https://class.coursera.org/posa-002/wiki/Installing_and_Using_Eclipse">here</a>.
-        If you're using a non-Eclipse development environment (such as
-        <a
-        href="http://www.jetbrains.com/idea/features/android.html">Intellij
-        IDEA</a> or <a
-        href="http://en.wikipedia.org/wiki/Android_Studio">Android
-        Studio</a>) or want to use a different build tool (such as <a
-        href="https://code.google.com/p/maven-android-plugin/">Maven</a>)
-        you'll need to enlist the help of other students on the online
-        discussion forum and/or the POSA MOOC <a
-        href="https://share.coursera.org/wiki/index.php/Posa-002:Main">Wiki</a>. Mavenized
-        versions of all the programming assignments are available <a
-        href="https://github.com/ilanpillemer/posa14-mavenised">here</a>.
-    </p>
-    </li>
-
-    <li><b>Where can students learn more about patterns and
-        frameworks?</b>
-
-      <P>Many videos about patterns and frameworks appeared in Section
-        2 and the Appendix of the <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2013-posa.html">Spring
-        2013 offering of the POSA MOOC</a>. You can find links to all
-        these videos <a
-        href="https://class.coursera.org/posasoftware-001/lecture/index">here</a>,
-        though you may need to register first at <a
-        href="https://www.coursera.org/course/posasoftware">this
-        link.</a> If you're a Safari online book club member you
-        should check out the <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/">Design
-        Patterns in Java</a> video training series that covers the
-        "Gang-of-Four" patterns.
-      </p>
-    </li>
-
-    <li><b>Which web browsers are recommended</b>
-
-      <p>Coursera recommends using the Chrome and Firefox
-        browsers. There's also a <a
-        href="http://help.coursera.org/customer/portal/articles/1364448-mobile-faq">mobile
-        app</a> for Coursera MOOC, as well.
-      </p>
-    </li> 
-
-    <li><b>Can students use programming language [X] for the
-        course?</b>
-
-      <p>The programming assignments in the Android portion of this
-        course are designed for the Java programming language.  The
-        cloud computing portion may provide more flexibility, but it
-        will also focus largely on Java, as well. Although you're
-        welcome to use other languages on Android for your personal
-        edification, if you stray from Java you'll have more work to
-        do to map what we're covering in the videos and projects to
-        the languages you want to use. You may also find it hard to
+      <p>The project in this Capstone course is designed for the Java programming language using Android and Spring.  Although you're
+        welcome to use other programming languages or computing environments for your personal
+        edification, if you stray from Java, Android, and Spring you won't
         get feedback on your work via the Coursera <a
         href="http://help.coursera.org/customer/portal/articles/971175-how-do-peer-assessments-work-">peer-grading
         system </a>.
       </p>
     </li> 
 
-    <li> <b>Where can students download the slides and source code
-        that are presented in the videos and the skeletons that are
-        provided for the programming assignments?</b>
-
-      <p>PDF versions of the slides will be available for download
-        after the videos are released onto the Coursera <a
-        href="http://www.coursera.org/course/posa/">POSA</a> MOOC
-        website each week. These versions of the slides will have
-        clickable links to make it easy to navigate to the
-        supplemental material referenced in the slides.  All the
-        source code examples and skeletons for the programming
-        assignments will be available in this <a
-        href="https://github.com/douglascraigschmidt/POSA-14/">GitHub
-        repository</a> once the Coursera POSA MOOC 
-        starts. A "cheat sheet" for using Git is available <A HREF="https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf
-">here</a> and step-by-step instructions for using GitHub are
-        available <a
-        href="https://help.github.com/articles/set-up-git">here</a>
-        and a video explaining the basics of Git and GitHub is
-        available <a
-        href="https://www.youtube.com/watch?v=U8GBXvdmHT4">here</a>.
-      </p>
-    </li>
-
-    <li> <b>How will the 2014 version of the POSA MOOC differ from the
-        2013 version?</b>
-
-      <p>Alhough the 2014 POSA MOOC will cover many of the same
-        patterns (plus new ones), it will be radically different than
-        the 2013 version in almost every other respect. The 2014 POSA
-        MOOC won't cover some of the more "abstract" topics we
-        discussed in the 2013 POSA MOOC. For example, we won't have
-        (new) videos on pattern relationships (e.g., pattern
-        sequences, pattern languages, etc.), general discussions of
-        frameworks, design dimensions of concurrency and networking,
-        overview of middleware stacks, etc., since (1) that's outside
-        the scope of Android and (2) we already have those videos
-        available in the <a
-        href="https://class.coursera.org/posa-001">2013 POSA
-        archives</a>, so you can rewatch the older videos for more
-        information on the themes of object-oriented software
-        patterns, frameworks, and design dimensions. the 2014 POSA
-        MOOC will cover many POSA2 and GoF patterns addressed in
-        Section 3 of the 2013 POSA MOOC, though they'll be presented
-        in the context of Java and Android instead of C++ and
-        ACE.
-      </p>
-    </li> 
-
-    <li> <b>Where is the material from the 2013 POSA MOOC available
-        online?</b>
-
-      <p>All the video lectures, assignments, quizzes, and discussion
-        forum postings from the 2013 offering of the POSA MOOC is
-        available <a
-        href="https://class.coursera.org/posasoftware-001/lecture/index">here</a>,
-        though you may need to register first at <a
-        href="https://www.coursera.org/course/posasoftware">this
-        link.</a> A summary of the 2013 POSA MOOC is also available <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2013-posa.html">here</a>.
-    </p>
-    </li>
-
-    <li> <b>Why does this MOOC's name start with "Pattern-Oriented
-        Software Architecture?</b>
-
-      <p>All MOOCs <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/">Douglas
-        C. Schmidt</a> teaches on Coursera have a focus on <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/POSA">pattern-oriented
-        software architecture</a>, which is a programming paradigm that applies patterns to guide the    
-        design and implementation of software frameworks, components, and applications. The details of what 
-        sorts of patterns--and what applications of patterns we'll
-        cover--differ from MOOC-to-MOOC, but the patterns focus is
-        consistent - hence the common prefix for the names.
-      </p>
-    </li>
-
     <li><b>What is the schedule for the course?</b>
 
-      <p>This MOOC, like all Coursera MOOCs, uses pre-recorded videos
-        for all the lecture material. As a result, there's no set time
-        when the class occurs, e.g., you can watch the videos at a
-        time and a pace that is most convenient for you. There will be
-        periodic programming assignments that will have a deadline,
-        which will be clearly marked on the <a
-        href="https://class.coursera.org/posa-002">POSA MOOC
-        website</a> in the <a
-        href="https://class.coursera.org/posa-002/api/course/calendar"
-        title="Link:
-        https://class.coursera.org/posa-002/api/course/calendar">course
-        calendar</a> by clicking on the calendar icon next to the
-        "Upcoming Deadlines" label. This calendar is automatically
-        updated as the material is released. Each week for the first
-        eight weeks (starting with Week 1) a programming assignment
-        will be released by Monday (see the POSA MOOC <a
-        href="https://github.com/douglascraigschmidt/POSA-14/tree/master/assignments">GitHub
-        repository</a> for the assignments). It will be due exactly
-        two weeks from when it is released. Likewise, there will be
-        weekly quizzes, released by the beginning of each week, though
-        their due dates will all be the last day of class so you can
-        take them as time permits (naturally, there won't be any "late
-        dates" for quizzes since they are due the last day of
-        class). Finally, we'll have periodic "virtual office hours,"
-        where I'll answer questions from students and lead impromptu
+      <p>The Capstone starts the week of Oct. 5th, runs five weeks, and includes two grading and feedback activities. The first activity will occur the week of Oct. 19th, with the goal of ensuring that each student has an acceptable project design and implementation plan.  The second activity will start the week of Nov. 16th, with the goal of ensuring that each student has a working project, which they will demonstrate in several ways outlined below. Each student will select one Capstone project specification to implement from the list provided by the instructors. We'll also have periodic "virtual office hours,"
+        where the Course instructors will answer questions from students and lead impromptu
         discussions with students live via Google Hangout and
         YouTube. All these virtual office hours will also be recorded
         and uploaded to the Coursera website so you can watch them at
