@@ -11,35 +11,19 @@
 <li>	Apps must use at least one advanced capability or API from the following list covered in the MoCCA Specialization: multimedia capture, multimedia playback, touch gestures, sensors, or animation. Experienced students are welcome to use other advanced capabilities not covered in the specialization, such as BlueTooth or Wifi-Direct networking, push notifications, or search. Moreover, projects that are specified by commercial organizations may require the use of additional organization-specific APIs or features not covered in the MoCCA Specialization. In these cases, relevant instructional material will be provided by the specifying organization. 
 <li>	Apps must support at least one operation that is performed off the UI Thread in one or more background Threads or a Thread pool.
 <li>	There may also be additional project-specific requirements (e.g., required use of a particular project-specific API or service).
+</ul>
     </li>
 
-    <li><b>How does this MOOC compare/contrast with courses at
-        Vanderbilt?</b>
+    <li><b>What are your expectations about students taking this Capstone?</b>
+To complete the Capstone project all students must have access to the following:
+<ul>
+<li>	Screencast software (e.g., see http://mashable.com/2008/02/21/screencasting-video-tutorials). 
+<li>	For some projects, students may need to have a webcam or microphone.
+<li>	A publicly-accessible website to upload their screencast (e.g., YouTube or some Coursera-managed site)
+<li>	A working Virtual Box 4.3.12 installation or a public URL for accessing the HTTP-based API of the cloud service hosted on infrastructure, such as Google AppEngine or Amazon EC2.
+<li>	A non-public repository for developing their solution so they don’t violate the Coursera Code of Conduct by allowing other students to copy their solutions.
+</li>
 
-         <p>The material in this MOOC is based on senior-level
-        undergraduate courses we teach at Vanderbilt, such as the
-        <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS
-        282</a> course, which focuses on teaching mobile software
-        development at both a conceptual level (e.g., an understanding
-        of software patterns, object-oriented design, and frameworks)
-        and a practical level (e.g., experience programming Android
-        applications using Java and Eclipse). Students in
-        this course are expected to be (1) familiar with Java, Eclipse, and source code control systems, 
-        and (2) capable of learning new material without significant
-        hand-holding by the teachers and course staff. The lecture
-        material in CS 282 is based on the material shown in this MOOC
-        (earlier versions of this material presented live in CS 282 are available at this a <a
-        href="http://www.youtube.com/playlist?list=PLZ9NgFYEMxp50tvT8806xllaCbd31DpDy">YouTube
-        channel</a>). The quizzes, programming assignments, and degree
-        of feedback for the Vanderbilt courses are different, however,
-        since the courses at Vanderbilt only have several dozen students (instead of ~80,000 students), so
-        the assignments are much more challenging and there's significantly more personalized guidance and in-depth assessments from the
-        teachers and course staff that can't be replicated in a MOOC (yet).</p>
-    </li>
-
-    <li><b>What are your assumptions about--and expectations
-        for--students taking this MOOC?</b>
 
       <p>As mentioned in FAQ item #2 above, this MOOC is based on material we teach to
         senior-level undergraduate students at Vanderbilt. This
