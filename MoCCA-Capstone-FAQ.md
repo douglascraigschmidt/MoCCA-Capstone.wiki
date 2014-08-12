@@ -23,7 +23,7 @@
 <li>	A working Virtual Box 4.3.12 installation or a public URL for accessing the HTTP-based API of the cloud service hosted on infrastructure, such as Google AppEngine or Amazon EC2.
 <li>	A non-public repository for developing their solution so they don’t violate the Coursera Code of Conduct by allowing other students to copy their solutions.
 </ul>
-</li>
+</li><p>
 
     <li> <b>What is the course staff policy for monitoring and
       answering discussion forum threads and questions?</b>
@@ -47,13 +47,12 @@
       </p>
     </li>
 
-    
     <li><b>Will there be a Verified Certificate for students
         who complete this Capstone course?</b>
 
       <p>Yes. Students who successfully complete the Capstone project in this course <u>prior to the completion of the
         MOOC</u> will receive a Verified Certificate signed by
-        the instructors.  </p>
+        the instructors. </p>
     </li> 
 
     <li> <b>Who is eligible to take the Capstone project course?</b>
@@ -108,22 +107,6 @@
       </p>
     </li> 
 
-    <li> <b>What are the plans for
-        offering the MoCCA Specialization again in the future?</b>
-
-      <P>We are planning to re-offer the MoCCA Specialization starting
-        with Prof. Porter's MOOC on <a
-        href="https://www.coursera.org/course/android">Programming
-        Mobile Applications for Android Handheld Systems</a> towards the end of September
-        of 2014.  For those
-        students who haven't yet achieved a Verified Certificate with
-        Distinction in Prof. Porter's MOOC, this will be your next
-        chance to become eligible for the next Capstone project course
-        (see FAQ item #11). The other MOOCs in the Specialization will most likely be offered again in the Spring of 2015, though we may split them up into smaller MOOCs focusing on targeted topics related to (1) Java Concurrency, (2) Android Concurrency and Communication, (3) Android and Cloud Security, and (4) Cloud Computing.  As soon as these plans are finalized we'll post
-        an announcement with the start dates and detailed schedule.
-      </p>
-    </li> 
-
     <li> <b>How long will the course material be available online
         after the MOOC ends?</b> 
 
@@ -132,365 +115,60 @@
     </p>
     </li> 
 
-    <li> <b>Where is the source code that corresponds to the pathnames
-        embedded in the slides shown in the videos?</b>
+       <li><b>Will there be much flexibility in the schedule of deadlines
+        for project in the Capstone course?</b>
 
-      <p>All the Android source code referenced by the pathnames in
-        the slides shown in the videos is available from <a
-        href="http://source.android.com/">here</a> (likewise, just the
-        relevant parts of the Android 4.0 code that we'll be using are
-        available from <a
-        href="https://class.coursera.org/posa-002/wiki/Source_Code_By_Week"
-        title="Link:
-        https://class.coursera.org/posa-002/wiki/Source_Code_By_Week">https://class.coursera.org/posa-002/wiki/Source_Code_By_Week</a>). If
-        you download this source code to your computer the pathnames
-        will be relative to the top-level source directory and
-        typically start with the bionic, dalvik, frameworks, libcore,
-        or packages pathname prefixes. The source code shown for more
-        examples is based on Android 4.0, which is the so-called "Ice
-        Cream Sandwich" release. The code we examine, however, should
-        be largely the same in later versions of Android, as well.
-      </p>
-    </li> 
-
-    <li><b>Will there be much flexibility in the schedule of deadlines
-        for programming assignments in the POSA MOOC?</b>
-
-      <p>There will be no flexibility in the schedule or partial credit for the programming assignments since
+      <p>There will be no flexibility in the schedule or partial credit for the project since
         this causes chaos with the peer grading system and greatly
         increases the load on the course staff. The "course staff" is
-        very small (just Doug Schmidt and Jules White), so we're
+        very small, so we're
         unlikely to have enough spare time to keep track of flexible
-        deadlines. It's possible to miss the deadline for a programming assignment and still achieve a "Statement of Accomplishment with Distinction," as discussed <A HREF="https://class.coursera.org/posa-002/wiki/SoA">here</a>. However, students who unable to do the assignments in
-        the allotted time frame should consider "auditing" the POSA
-        MOOC for this offering and then take it again when it's
-        offered again in the future. Please see item #25 in the FAQ at
-        <a
-        href="http://www.coursera.org/course/posa">http://www.coursera.org/course/posa</a>
-        for more thoughts on if/when these MOOCs may be offered again.
-      </p>
+        deadlines.       </p>
     </li> 
 
-    <li><b>How closely aligned will the
-        programming assignments be between MOOCs in the MoCCA
-        Specialization?</b>
-
-      <p>A project in each MOOC in the
-        MoCCA Specialization will involve adding capabilities to the
-        iRemember app. The instructors for all the MOOCs are working
-        together to ensure the iRemember project is properly aligned,
-        though it won't be necessary to have completed the previous
-        iRemember project(s) in a given MOOC. Moreover, the other
-        programming assignments in their MOOCs will reflect the focus
-        of their respective MOOCs since (1) the topics are largely
-        different in each MOOC and (2) there's no requirement that
-        students must take the MOOCs in a particular sequence, so
-        inter-MOOC dependencies will be minimized.
-      </p>
-    </li> 
-
-    <li><b>How will the programming assignments be submitted and
-        assessed?</b>
-
-      <p>By Monday of each week for the first eight weeks (starting with Week 1) a
-        programming assignment will be released via <a
-        href="https://github.com/douglascraigschmidt/POSA-14/tree/master/assignments">GitHub</a> (we are    
-        also releasing previews of the assignments on GitHub as we finish them.  If you don't see an 
-        assignment posted on GitHub yet it's because we're still working on it). Every assignment
-        will be due exactly two weeks from when it is released. Since we don't have the time or staffing 
-        resources to create entirely auto-graded programming assignments, we'll use the
-        following hybrid assessment method for most of the assignments:
-      </p>
-
-      <ul>
-        <li><p>Auto-assessments, which will be performed via automated
-        JUnit or Robotium regression tests supplied with each programming
-        assignment. Students can run these regression tests locally on
-        their computers to ensure their solutions work "correctly" prior
-        to submitting them.  Naturally, passing these tests doesn't guarantee a 100% correct 
-        solution since it's beyond the capabilities of JUnit or Robotium to 
-        ensure properties of concurrent programs. </p> </li> 
-
-        <li><p>Peer assessment, which will involve having five other students in the MOOC 
-        compile/run the automated JUnit regression tests on the submitted solutions to
-        ensure that the solution actually produces the expected output (i.e., isn't "faked") and 
-        to check other properties of a correct solution that may not be correctly assessed by the 
-        automated regression tests, which aren't always 100% accurate for concurrent programs.</p></li>
-      </ul>
-
-      <p>A project will involve adding
-        capabilities to the iRemember app started in Dr. Porter's
-        MOOC; it will likely be entirely peer-graded unless we get
-        volunteers to develop suitable JUnit regression tests for it.
-        As the assignments are released (and prior to their due date)
-        we'll use the Coursera <a
-        href="https://class.coursera.org/posa-002/human_grading">Peer
-        Assessment mechanism</a> to do the actual submissions.
-        Previews of the programming assignments are available at this
-        <a
-        href="https://github.com/douglascraigschmidt/POSA-14/">GitHub
-        repository</a>, though there may be some changes to the
-        assignments and skeleton code before they are officially
-        released through the Peer Assignment page at the beginning of each week. As long as you're using Git correctly you should have no problems merging these changes into your local copies.  Once the assignments are officially released, however, the code won't change any more (unless a showstopper bug is found).
-      </p>
-    </li>
-
-    <li><b>Will the links in the MOOC lecture videos be made clickable
-        and/or consolidated into a single convenient location?</b>
-
-      <p>Students in the POSA MOOC are crowd-sourcing the links from
-        all the lecture slides and adding them to the <a
-        href="https://share.coursera.org/wiki/index.php/posa-002:Main">POSA
-        wiki</a>, so please contribute to this effort. All the lecture
-        slides will be available in PDF form after the videos have
-        been uploaded to the Coursera <a
-        href="http://www.coursera.org/course/posa/">POSA</a> MOOC
-        website each week, so you can also access the links that
-        way. Note that the "Introduction" videos have no associated
-        PDF files.
-      </p>
-    </li> 
-
-    <li><b>Where are good sources of tutorials and
-        examples for Java and Android concurrency
-        mechanisms?</b>
-
-      <p>Concurrency is not an easy topic to master, so students
-        should leverage multiple sources of learning.  Nearly every
-        video in Section 1 (and beyond) has code fragments straight
-        out of Android, all of which is available from <a
-        href="http://source.android.com/" title="Link:
-        http://source.android.com/">source.android.com</a> or just the
-        relevant parts of the Android 4.0 code we use are available
-        from <a
-        href="https://class.coursera.org/posa-002/wiki/Source_Code_By_Week">here</a>. The
-        Java code from the <a
-        href="http://developer.android.com/reference/java/util/concurrent/package-summary.html">java.util.concurrent</a>
-        package in libcore/luni/src/main/java/java/util/concurrent is
-        an excellent way to see how Java concurrency mechanisms
-        covered in the POSA MOOC videos are developed and used in
-        practice. We've developed complete example programs for the
-        MOOC that are available <a
-        href="https://github.com/douglascraigschmidt/POSA-14/tree/master/ex">here</a>. There's
-        also example code in the assignments available <a
-        href="https://github.com/douglascraigschmidt/POSA-14/tree/master/assignments">here</a>,
-        though you'll need to fill in the "TODO" comments to get them
-        to work. In addition, useful tutorials on Java concurrency
-        mechanisms appear <a
-        href="http://docs.oracle.com/javase/tutorial/essential/concurrency">here</a>
-        and <a
-        href="http://tutorials.jenkov.com/java-util-concurrent/">here</a>. Finally,
-        consider reading the books listed in the "Suggested Readings"
-        Section of the <a href="http://www.coursera.org/course/posa"
-        title="Link: http://www.coursera.org/course/posa">POSA MOOC
-        page</a>.
-      </p>
-    </li> 
-
+  
     <li><b>How can students help improve the
-        form and content of the video lectures?</b>
+        form and content of the Capstone project?</b>
 
       <p>Please leave your constructive comments and suggestions for
         improving the content of the video lectures in the discussion
         forum entitled <a 
-        href="https://class.coursera.org/posa-002/forum/list?forum_id=10008">Suggestions
-        for Improving the Video Lectures</a>. The most useful
-        suggestions are ones that help us improve the technical
-        accuracy and quality of the material, rather than just
-        commenting on the presentation format and style. Although
+        href="https://class.coursera.org/capstonedryrun-001/forum/list?forum_id=10004">Suggestions
+        for Improving the Capstone project course</a>. Although
         there may not be time to address these comments for this
-        offering of the POSA MOOC, we'll consider them for future
-        offerings. In addition, these suggestions will help to improve
-        the LiveLessons versions of these lectures that will be
-        created during the summer of 2014. Please see <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/">this
-        link</a> for more information about the LiveLessons series,
-        including the first set of videos on <a
-        href="http://techbus.safaribooksonline.com/video/programming/java/9780133489989?bookview=overview">Design
-        Patterns with Java</a>. Also, if you spot any typos or
-        problems with subtitles for the videos please note them <a
-        href="https://class.coursera.org/posa-002/forum/list?forum_id=10018">here</a>
-        so we can fix them.
-      </p>
+        offering of the Capstone project course, we'll consider them for future
+        offerings.       </p>
     </li> 
 
-    <li><b>How can students keep
-        informed about important due dates for assignments?</b>
 
-      <p>Once the 2014 POSA MOOC has officially begun (in mid-May),
-        there will be a calendar of events listing the due dates,
-        etc. Likewise, reminders will be posted periodically to the
-        Announcements page (and thus disseminated via email to all
-        enrolled students). Ultimately, however, students are
-        responsible for keeping track of the deadlines and procedures
-        related to properly submitting the MOOC assignments.  Given
-        the large number of students enrolled in the MOOC, there will
-        be little/no support for individual extensions or special
-        handling of late or improperly submitted solutions to the
-        assignments.
-      </p>
-    </li> 
-
-    <li><b>How many hours per week will be required for the POSA
-        MOOC?</b>
+    <li><b>How many hours per week will be required for the Capstone project
+        course?</b>
 
       <p>There's no 100% accurate way to estimate how long any given
-        student will require to watch the videos and complete the
-        quizzes and assignments each week since each person has
-        different background, aptitude, motivation, learning style,
-        etc. Moreover, some students are doing the "normal track" and
-        others are doing the "distinction track". With that caveat in
-        mind, please see <a
-        href="https://class.coursera.org/posa-002/wiki/SoA">this
-        link</a> for rough estimates of how much time <i>may</i> be
-        required, depending on which track a student is
-        doing. Concurrency is not an easy topic to master, however, so
-        if doing the material assigned for the "distinction track"
-        consumes an excessive amount of time please consider switching
-        to the "normal track",l which requires much less work since
-        there are no programming assignments.
-      </p>
+        student will require to complete the
+        Capstone project each week since each person has
+        different background, aptitude, experience,motivation, etc. We anticipate that students will need to work at least 8-12 hours per week to finish the project, but feel free to work more than this amount of time.      </p>
     </li> 
 
-    <li><b>What are some consequences of the "massiveness" of a MOOC?</b>
-
-      <p>The massive number of students in the POSA MOOC (50,000+)
-        impacts some aspects of the course that differentiate it from
-        a traditional face-to-face courses, such as the courses the
-        instructors teach at Vanderbilt and the University of
-        Maryland.  In particular:
-      </p>
-
-      <ul>
-        <li><p>The POSA MOOC course staff will not be able to provide
-        individual feedback on student assignments, though we will
-        present our solutions to the assignments in the weekly
-        "virtual office hours" (see <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/PDF/POSA-MOOC.pdf">this
-        paper</a> for more information on virtual office hours). If
-        you run into problems feel free to post your buggy code to the
-        appropriate <a
-        href="https://class.coursera.org/posa-002/forum/list?forum_id=3">assignment
-        discussion forum</a> so that other students can provide you
-        tips on fixing your bugs.  Please don't post working solutions
-        to the discussion forum, however, since that violates the
-        Coursera Code of Conduct.  </p></li>
-
-        <li><p>Some things will inevitably go awry, e.g., peer graders
-        will undoubtedly not follow the rubric correctly, unit tests
-        will need to change, students will forget to add their source
-        code when they submit their solutions, important deadlines
-        will be missed due to unforeseen circumstances, assignments
-        will be modified after they are released, etc.</li></ul><p>Due
-        to the massive number of students--coupled with the very
-        limited course staff--it's unfortunately sometimes the case
-        that the instructors won't be able to "make it right" in a
-        manner that makes everyone happy. In these situations, our
-        goal is to maximize the opportunity for as many students as
-        possible to gain access to a world-class education. Other
-        considerations (such as consistency, fairness, and
-        accountability) are also relevant, but our first priority is
-        to help empower students with an education that will improve
-        their lives.  
-      </p>
-    </li>
-
-    <li><b>How do the CS 282 videos relate to the 2014 POSA MOOC
-        videos?</b>
-
-      <p>The ~20 hours videos from the Vanderbilt course <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS 282:
-        Systems Programming with Android</a> available on the YouTube
-        playlist at <a
-        href="http://www.youtube.com/watch?v=lHbIwoevePE&amp;list=PLZ9NgFYEMxp50tvT8806xllaCbd31DpDy"
-        target="">http://www.youtube.com/watch?v=lHbIwoevePE&amp;list=PLZ9NgFYEMxp50tvT8806xllaCbd31DpDy</a>
-        overlap with some of the concurrency-related material
-        presented in the 2014 POSA MOOC. However, these YouTube videos
-        are not a substitute for the 2014 POSA MOOC videos, which will
-        be aligned with the programming assignments and topics covered
-        in the MOOC (and which are also much higher quality and more
-        technically accurate). The CS 282 videos are still a valuable
-        resource to supplement the MOOC videos since they cover some
-        topics, such as the Android Development Environment,
-        Activities, certain local Inter-Process Communication (IPC)
-        mechanisms, etc., that don't appear in the 2014 POSA
-        MOOC.
-      </p>
-    </li> 
-
-    <li><b>What are "Virtual Office Hours"?</b>
+       <li><b>What are "Virtual Office Hours"?</b>
 
       <p>"Virtual Office Hours" provide an opportunity for instructors
         to interact in real-time with students once a week on
-        questions about material covered in the video lectures,
-        quizzes, and programming assignments. Google Hangout on the
-        Air and YouTube (see the <a
-        href="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4IcAmAvXPU794VydFkzKeF"
-        title="Link:
-        https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4IcAmAvXPU794VydFkzKeF">Virtual
-        Office Hours videos</a> from the 2013 POSA MOOC) are used as
+        questions about material covered the Capstone projects. Google Hangout on the
+        Air and YouTube are used as
         the means to engage with students. Google Handout
         automatically records the office hour discussions, which are
-        then uploaded to the POSA MOOC website so students can view
+        then uploaded to the MoCCA Capstone project website so students can view
         them offline if they can't make it to the live
         events. Likewise, any questions post to the discussion forum
         on <a
-        href="https://class.coursera.org/posa-002/forum/list?forum_id=10013"
+        href="https://class.coursera.org/capstonedryrun-001/forum/list?forum_id=8"
         title="Link:
-        https://class.coursera.org/posa-002/forum/list?forum_id=10013">Virtual
+        https://class.coursera.org/capstonedryrun-001/forum/list?forum_id=8">Virtual
         Office Hours</a> will be answered during the session.
       </p>
     </li>
-    
-    <li><b>How much of the Android software stack is covered by the
-        MoCCA Specialization?</b>
-
-      <p>The MOOCs that comprise the <a
-        href="https://www.coursera.org/specialization/mobilecloudcomputing/2">MoCCA
-        Specialization</a> cover a wide range of Android and Cloud
-        Computing middleware and application topics, as summarized in
-        <a href="https://www.youtube.com/watch?v=JSkvChTSanM">this
-        overview video</a>. However, this Specialization does not
-        (yet) cover the <a
-        href="https://www.facebook.com/note.php?note_id=461505383919">full
-        stack</a> of Android and Cloud Computing software. In
-        particular, the Android Linux kernel, user-level device
-        drivers, native development kit, Dalvik virtual machine, and
-        C/C++-based library and service layers are not covered.in
-        detail. Likewise, certain Android middleware topics (such as
-        local inter-process communication mechanisms, network
-        programming, Bound and Unbound Services, and Content
-        Providers) are only touched upon briefly. Future offering of
-        the MoCCA Specialization will (hopefully) provide more
-        coverage of these topics, as time and resources permit.
-      </p>
-    </li>
-
-    <li><b>What's the best way to watch the videos to avoid being
-        distracted by the presenter's style and/or call-outs to
-        embedded URLs?</b>
-
-      <p>The particular style for the video lectures was choose to (1)
-        mimic the experience of a face-to-face lecture class and (2)
-        minimize the amount of time spent post-producing the
-        videos. The frequent call-outs to embedded URLs is motivated
-        by the reasons outlined in FAQ item #6 above and to simplify
-        the post-production process (for which we have very limited
-        resources). However, some students find this style distracting
-        during the videos.  The easiest way to resolve the presenter
-        distraction is to simply move the media player window so that
-        only the slides are visible.  Ultimately, better solution will
-        materialize in the LiveLessons version of this material that
-        we'll create during the summer of 2014, which will be
-        professionally edited by Pearson, so if you're a Safari online
-        book club member you'll be able to watch this material without
-        distractions.  More information (and examples of the
-        presentation format) are available at the <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/">Design
-        Patterns with Java</a> website..
-      </p>
-    </li> 
-
+   
     <li><b>Can students use public source code repositories to store
         their solutions to the programming assignments?</b>
 
