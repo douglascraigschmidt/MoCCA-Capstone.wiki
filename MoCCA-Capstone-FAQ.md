@@ -205,6 +205,25 @@ Each student's project will be publicized in a Capstone gallery web site. We env
 <p>
 Students are welcome to use whatever version of Android and Spring they'd like since no one else has to built the app from scratch except its developer.
 </p>
+
+<li><b>What is a "Gift Chain" and what are some options for designing this entity?</b>
+<p>
+
+One way (though by no means the only way) to think about a "Gift Chain" is to use Coursera forum threads as the model for Gift Chains and forum posts as the model for Gifts. Given this model, the following assumptions may help to simplify/solidify your design:
+
+<ul>
+<li>A Gift will always be part of exactly one Gift Chain, either a Gift Chain that it starts (e.g. it is the first Gift in the Chain) or an existing Gift Chain (e.g., a forum post is in one thread).
+
+<li>A Gift cannot be moved between Gift Chains (e.g., you don't have to implement functionality equivalent to moving a Gift to another forum thread).
+
+<li>If you create a Gift while viewing the list of Gift Chains, the Gift automatically creates a new Gift Chain (e.g., if you create a forum post outside of a specific thread, it starts a new thread).
+
+<li>If you create a Gift while viewing a specific Gift Chain, the Gift is automatically added to that Gift Chain (e.g., if you create a forum post inside of a specific thread, the post is attached to that thread).
+
+<li>If a Gift Chain was deleted, all of its Gifts would be deleted too and not accessible (e.g., if a forum thread is deleted, all of the linked posts are deleted too).
+</ul>
+
+You don't have to do things this way, but it is one way to narrow down the list of possible solutions.
 </li>
 
 </ol> 
