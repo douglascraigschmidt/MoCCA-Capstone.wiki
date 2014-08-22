@@ -232,4 +232,13 @@ You don't have to do things this way, but it is one way to narrow down the list 
 In general, it's fine to discuss topics like installation issues, tools, platforms, and design topics on the discussion forums.  As usual, however, please don't post Java code from your project. </p>
 </li>
 
+<li><b>Is it necessary to use @ElementCollection in the Potlatch application?</b>
+<p>
+@ElementCollection is not required to implement the spec for the Potlatch project. You are welcome to use it, but it is not necessary. Using @ElementCollection may be more a more or less efficient approach depending on the length of gift chains, read vs. write ratio, etc. </p>
+</li>
+
+<li><b>Where can we learn how to use Retrofit?</b>
+<p>
+The Retrofit lecture is available <A HREF="https://class.coursera.org/mobilecloud-001/lecture/83">here</a>. That lecture contains all of the knowledge that you should need to use Retrofit for the Potlatch application. Based on that lecture and the examples you should have what you need to build a client for Potlatch. </p>
+</li>
 </ol> 
