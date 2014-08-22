@@ -241,4 +241,10 @@ In general, it's fine to discuss topics like installation issues, tools, platfor
 <p>
 The Retrofit lecture is available <A HREF="https://class.coursera.org/mobilecloud-001/lecture/83">here</a>. That lecture contains all of the knowledge that you should need to use Retrofit for the Potlatch application. Based on that lecture and the examples you should have what you need to build a client for Potlatch. </p>
 </li>
+
+<li><b>What level of detail should be used for the design documents for the midpoint evaluation?</b>
+<p>
+The intent for the design documentation is to provide a relatively high-level overview of the design, with the focus on convincing the reviews that the proposed design will meet the various criteria addressed in the rubric that's available <A HREF="https://class.coursera.org/capstonedryrun-001/human_grading/view/courses/973382/assessments/3/submissions">here</a>. The user-facing components could be described using some sort of "wire-frame" diagrams showing the key screens the user will see. For the "backend" components on the device and server could be described via some diagrams outlining the software architecture at a high level, e.g., names of the key classes with their responsibilities.  One good way to do this is to automatically generate UML diagrams from Java classes.  </p>
+</li>
+
 </ol> 
