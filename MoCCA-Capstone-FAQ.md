@@ -239,7 +239,7 @@ In general, it's fine to discuss topics like installation issues, tools, platfor
 
 <li><b>Where can we learn how to use Retrofit?</b>
 <p>
-The Retrofit lecture is available <A HREF="https://class.coursera.org/mobilecloud-001/lecture/83">here</a>. That lecture contains all of the knowledge that you should need to use Retrofit for the Potlatch application. Based on that lecture and the examples you should have what you need to build a client for Potlatch. </p>
+The Retrofit lecture is available <A HREF="https://class.coursera.org/mobilecloud-001/lecture/83">here</a>. That lecture contains all of the knowledge that you should need to use Retrofit for the Potlatch application. Based on that lecture and the examples you should have what you need to build a client for Potlatch. Please note, however, that you don't need to use Retrofit to implement your client if you'd prefer to use a different solution. </p>
 </li>
 
 <li><b>What level of detail should be used for the design documents for the midpoint evaluation?</b>
