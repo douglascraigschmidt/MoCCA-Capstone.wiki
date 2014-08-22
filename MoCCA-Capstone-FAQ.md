@@ -202,9 +202,9 @@ Each student's project will be publicized in a Capstone gallery web site. We env
 </p>
 </li>
 
-<li><b>What versions of Android and Spring should be used to implement the project?</b>
+<li><b>What tools, programming languages, and IDEs should be used to implement the project?</b>
 <p>
-Students are welcome to use whatever version of Android and Spring they'd like since no one else has to built the app from scratch except its developer.
+The tools, languages, and IDEs should be the same as what you used in the past MOOCs. You can directly use each IDE that you have already setup for each course or combine them into a single Eclipse install. You should already have a JDK installed that was used for all three courses. Setting up a single Eclipse install that combines everything is optional and not needed to complete this project (although it can be helpful -- depending on your preferred way of working). You're also welcome to use whatever version of Android and Spring they'd like since no one else has to built the app from scratch except its developer.
 </p>
 
 <li><b>What is a "Gift Chain" and what are some options for designing this entity?</b>
