@@ -22,7 +22,8 @@
     <li><b>What are your expectations about students taking this Capstone?</b>
 <p>To complete the Capstone project all students must have access to the following:
 <ul>
-<li>	Screencast software (e.g., see http://mashable.com/2008/02/21/screencasting-video-tutorials). 
+<li>	Knowledge of text and/or drawing editor tools (e.g., MS Word, LaTex, ObjectAid, etc.) that can be used to create the required documentation and generate PDF file(s) that can be reviewed by peer assessors.
+<li> Screencast software (e.g., see http://mashable.com/2008/02/21/screencasting-video-tutorials). 
 <li>	For some projects, students may need to have a webcam or microphone.
 <li>	A publicly-accessible website to upload their screencast (e.g., YouTube or some Coursera-managed site)
 <li>	A working Virtual Box 4.3.12 installation or a public URL for accessing the HTTP-based API of the cloud service hosted on infrastructure, such as Google AppEngine or Amazon EC2.
