@@ -224,11 +224,11 @@ One way (though by no means the only way) to think about a "Gift Chain" is to us
 </ul>
 
 You don't have to do things this way, but it is one way to narrow down the list of possible solutions.</p>
-</li>
+</li><p>
 
 <li><b>What sorts of questions and topics are allowed on the discussion forms?</b>
 <p>
 In general, it's fine to discuss topics like installation issues, tools, platforms, and design topics on the discussion forums.  As usual, however, please don't post Java code from your project. </p>
-</li><p>
+</li>
 
 </ol> 
