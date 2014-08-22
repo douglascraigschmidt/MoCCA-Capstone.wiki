@@ -223,7 +223,7 @@ One way (though by no means the only way) to think about a "Gift Chain" is to us
 <li>If a Gift Chain was deleted, all of its Gifts would be deleted too and not accessible (e.g., if a forum thread is deleted, all of the linked posts are deleted too).
 </ul>
 
-You don't have to do things this way, but it is one way to narrow down the list of possible solutions.
+You don't have to do things this way, but it is one way to narrow down the list of possible solutions.</p>
 </li>
 
 <li><b>What sorts of questions and topics are allowed on the discussion forms?</b>
