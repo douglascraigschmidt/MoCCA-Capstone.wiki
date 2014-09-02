@@ -261,7 +261,7 @@ You must agree to the IP Statement in order to (1) have your project design docu
 </ul>
 
 Once the Capstone course is over you are welcome to distribute the design documents and source code more broadly or not, as you see fit. </p>
-</li>
+</li><p>
 
 <li><b>What sort of feedback should we give to students whose Mid-point Assessment document is very sparse?</b>
 <p>
