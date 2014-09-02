@@ -263,4 +263,11 @@ You must agree to the IP Statement in order to (1) have your project design docu
 Once the Capstone course is over you are welcome to distribute the design documents and source code more broadly or not, as you see fit. </p>
 </li>
 
+<li><b>What sort of feedback should we give to students whose Mid-point Assessment document is very sparse?</b>
+<p>
+If the Mid-point Assessment document is incomplete, vague, contradictory, etc., then please do the student a favor and hold them accountable for it. The purpose of the Mid-Point Assessment is to ensure that each student is in a position to succeed in their final submission of the Capstone project. If they don't demonstrate that they know what they are doing then they need to be aware that they are at risk for not passing the Capstone course. Naturally, providing useful feedback is great, though if the material is very sparse/incomprehensible then it may be hard to provide much useful feedback. 
+</p>
+</li>
+
+
 </ol> 
