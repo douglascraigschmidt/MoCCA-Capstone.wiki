@@ -252,4 +252,15 @@ The intent for the design documentation is to provide a relatively high-level ov
 There's no problem for students in the Capstone Dry Run who don't have time to finish the Potlatch project to choose to do the real Capstone in October.  To be fair to the other students, however, a different project must be selected instead of continuing with the Potlatch project used for the Capstone. </p>
 </li>
 
+<li><b>What is the intent of the IP Statement?</b>
+<p>
+You must agree to the IP Statement in order to (1) have your project design documents and source code evaluated by peer reviewers and (2) receive credit for the Capstone course.  The key things you're agreeing to do are
+<ul>
+<li> Keeping your design documents and source code in a private repository for the duration of the course.
+<li> Allowing peer reviewers the rights to inspect and evaluate your design documents and source code.
+</ul>
+
+Once the Capstone course is over you are welcome to distribute the design documents and source code more broadly or not, as you see fit. </p>
+</li>
+
 </ol> 
