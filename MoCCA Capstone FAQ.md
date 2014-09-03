@@ -269,9 +269,9 @@ If the Mid-point Assessment document is incomplete, vague, contradictory, etc., 
 </p>
 </li>
 
-<li><b>Is it permissible to reuse some of the code provided in the previous MOOCs for the Capstone project?</b>
+<li><b>Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?</b>
 <p>
-Yes, reusing code provided in previous MOOCs in the MoCCA Specialization is fine. 
+It's fine to reuse code provided in previous MOOCs in the MoCCA Specialization, including (but not limited to) the iRemember project, the video-service project, or the various examples provided in GitHub repositories associated with the previous MOOCs.
 </p>
 </li>
 
