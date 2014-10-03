@@ -167,9 +167,9 @@ The course staff will endeavor to reply to thoughtful technical questions or con
         them offline if they can't make it to the live
         events. Likewise, any questions post to the discussion forum
         on <a
-        href="https://class.coursera.org/capstonedryrun-001/forum/list?forum_id=8"
+        href="https://class.coursera.org/androidcapstone-001/forum/list?forum_id=8"
         title="Link:
-        https://class.coursera.org/capstonedryrun-001/forum/list?forum_id=8">Virtual
+        https://https://class.coursera.org/androidcapstone-001/forum/list?forum_id=8">Virtual
         Office Hours</a> will be answered during the session.
       </p>
     </li>
