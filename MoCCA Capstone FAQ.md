@@ -138,8 +138,8 @@ The course staff will endeavor to reply to thoughtful technical questions or con
       <p>Please leave your constructive comments and suggestions for
         improving the content of the video lectures in the discussion
         forum entitled <a 
-        href="https://class.coursera.org/capstonedryrun-001/forum/list?forum_id=10004">Suggestions
-        for Improving the Capstone project course</a>. Although
+        href="https://class.coursera.org/androidcapstone-001/forum/list?forum_id=10012">Suggestions
+        for Improvement</a>. Although
         there may not be time to address these comments for this
         offering of the Capstone project course, we'll consider them for future
         offerings.       </p>
