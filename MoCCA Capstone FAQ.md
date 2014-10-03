@@ -196,7 +196,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 
 <li><b>How will student projects be publicized?</b>
 <p>
-Each student's project will be publicized in a Capstone gallery web site. We envision creating a web page template fashioned on existing app stores displaying key project information and an embedded video of the project. Instructors, students, and possibly the general public will be able to vote for their favorite projects.  We will use this information as input when determining prize awards, possibly in conjunction with participating companies.
+Each student's project will be publicized in some type of Capstone gallery web site. We envision creating a web page template fashioned on existing app stores displaying key project information and an embedded video of the project. Instructors, students, and possibly the general public will be able to vote for their favorite projects.  We will use this information as input when determining prize awards, possibly in conjunction with participating companies.  The details of this gallery are still a work-in-progress by Coursera, so expect more information when the course is close to completing.
 </p>
 </li>
 
