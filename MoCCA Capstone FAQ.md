@@ -183,7 +183,7 @@ The course staff will endeavor to reply to thoughtful technical questions or con
         encourage students to copy each others work, which is a
         violation fo the Coursera code of conduct that does not allow
         students to share work unless explicitly instructed by course
-        policies.
+        policies.  After the course is over students are welcome to release their code publically.
       </p>
     </li> 
 
