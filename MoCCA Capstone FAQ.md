@@ -242,12 +242,7 @@ The Retrofit lecture is available <A HREF="https://class.coursera.org/mobileclou
 
 <li><b>What level of detail should be used for the design documents for the midpoint evaluation?</b>
 <p>
-The intent for the design documentation is to provide a relatively high-level overview of the design, with the focus on convincing the reviews that the proposed design will meet the various criteria addressed in the rubric that's available <A HREF="https://class.coursera.org/capstonedryrun-001/human_grading/view/courses/973382/assessments/3/submissions">here</a>. The user-facing components could be described using some sort of "wire-frame" diagrams showing the key screens the user will see. For the "backend" components on the device and server could be described via some diagrams outlining the software architecture at a high level, e.g., names of the key classes with their responsibilities.  One good way to do this is to automatically generate UML diagrams from Java classes.  </p>
-</li>
-
-<li><b>Can students who don't finish the Capstone Dry Run also participate in the actual Capstone?</b>
-<p>
-There's no problem for students in the Capstone Dry Run who don't have time to finish the Potlatch project to choose to do the real Capstone in October.  To be fair to the other students, however, a different project must be selected instead of continuing with the Potlatch project used for the Capstone. </p>
+The intent for the design documentation is to provide a relatively high-level overview of the design, with the focus on convincing the reviews that the proposed design will meet the various criteria addressed in the rubric that's available <A HREF="https://class.coursera.org/androidcapstone-001/human_grading">here</a>. The user-facing components could be described using some sort of "wire-frame" diagrams showing the key screens the user will see. For the "backend" components on the device and server could be described via some diagrams outlining the software architecture at a high level, e.g., names of the key classes with their responsibilities.  One good way to do this is to automatically generate UML diagrams from Java classes.  </p>
 </li>
 
 <li><b>What is the intent of the IP Statement?</b>
