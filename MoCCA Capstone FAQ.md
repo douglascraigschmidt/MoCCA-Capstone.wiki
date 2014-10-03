@@ -94,9 +94,7 @@ The course staff will endeavor to reply to thoughtful technical questions or con
    
     <li><b>Can students use programming language [X] for the Capstone project?</b>
 
-      <p>The project in this Capstone course is designed for the Java programming language using Android and Spring.  Although you're
-        welcome to use other programming languages or computing environments for your personal
-        edification, if you stray from Java, Android, and Spring you won't
+      <p>The projects in this Capstone course are designed for the Java programming language using Android and Spring.  If you stray from Java, Android, and Spring you won't
         get feedback on your work via the Coursera <a
         href="http://help.coursera.org/customer/portal/articles/971175-how-do-peer-assessments-work-">peer-grading
         system </a>.
