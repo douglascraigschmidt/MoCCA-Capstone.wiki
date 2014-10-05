@@ -297,5 +297,11 @@ No, they are all intended to be roughly the same degree of difficulty, though yo
 </p>
 </li>
 
+<li><b>Should the project submissions identify who the authors is?</b>
+<p>
+No, please don't put any information into the submission indicating who the author is.
+</p>
+</li>
+
 
 </ol> 
