@@ -280,5 +280,10 @@ You're welcome to choose the project at any point, as long as you meet the submi
 </p>
 </li>
 
- 
+<li><b>What are the statistics for the MoCCA Capstone?</b>
+<p>
+Of the several hundred thousand students who enrolled starting in the 1st MOOC in the MoCCA Specialization, ~1,300 received a Verified Certificate with Distinction, making them eligible for the Capstone.  We expect ~1,000 will participate in the Capstone.
+</p>
+</li>
+
 </ol> 
