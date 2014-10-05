@@ -308,4 +308,11 @@ No, please don't put any information into the submission indicating who the auth
 Students are welcome to work on one or more Capstone project, but can only submit one to avoid creating excessive work for peer assessors.
 </p>
 </li>
+
+<li><b>Are students supposed to stick with the default names for the projects (Potlach/Multibo/Symptom Management) in their apps?</b>
+<p>
+Students are welcome to name their apps whatever they'd like, but their submissions need to make it clear which project specification they implement.
+</p>
+</li>
+
 </ol> 
