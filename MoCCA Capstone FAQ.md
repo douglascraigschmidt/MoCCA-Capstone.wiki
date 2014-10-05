@@ -291,5 +291,11 @@ No, the intent of the MoCCA Capstone is to give students a chance to develop mob
 </p>
 </li>
 
+<li><b>Is there any intentional difference in the degree of difficulty of the available Capstone projects?</b>
+<p>
+No, they are all intended to be roughly the same degree of difficulty, though you are free to add extra features or implementation enhancements as you see fit.
+</p>
+</li>
+
 
 </ol> 
