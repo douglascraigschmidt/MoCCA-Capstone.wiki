@@ -246,10 +246,11 @@ The intent for the design documentation is to provide a relatively high-level ov
 
 <li><b>What is the intent of the IP Statement?</b>
 <p>
-You must agree to the IP Statement in order to (1) have your project design documents and source code evaluated by peer reviewers and (2) receive credit for the Capstone course.  The key things you're agreeing to do are
+You must agree to the IP Statement to (1) have your project design documents and source code evaluated by peer reviewers and (2) receive credit for the Capstone course.  The key things you're agreeing to do are
 <ul>
 <li> Keeping your design documents and source code in a private repository for the duration of the course.
 <li> Allowing peer reviewers the rights to inspect and evaluate your design documents and source code.
+<li> Not releasing proprietary source code in your solution, i.e., source code that isn't mean to be available in non-open-source form.
 </ul>
 
 Once the Capstone course is over you are welcome to distribute the design documents and source code more broadly or not, as you see fit. </p>
