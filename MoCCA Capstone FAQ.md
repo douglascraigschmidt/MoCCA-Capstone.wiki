@@ -80,7 +80,7 @@ The course staff will endeavor to reply to thoughtful technical questions or con
         Specialization, you are still welcome to attempt a Verified
         Certificate with Distinction in the 2nd and 3rd MOOCs in the
         Specialization. If you succeed in attaining the Verified
-        Certificates with Distintion in these two MOOC all you'll need
+        Certificates with Distinction in these two MOOC all you'll need
         to do is take Professor Porter's 1st MOOC when it's offered
         next, at which point you'll be eligible to take the next
         offering of the Capstone project course (i.e., not the one
@@ -152,20 +152,20 @@ The course staff will endeavor to reply to thoughtful technical questions or con
       <p>There's no 100% accurate way to estimate how long any given
         student will require to complete the
         Capstone project each week since each person has
-        different background, aptitude, experience,motivation, etc. We anticipate that students will need to work at least 8-12 hours per week to finish the project, but feel free to work more than this amount of time.      </p>
+        different background, aptitude, experience, motivation, etc. We anticipate that students will need to work at least 8-12 hours per week to finish the project, but feel free to work more than this amount of time.      </p>
     </li> 
 
        <li><b>What are "Virtual Office Hours"?</b>
 
       <p>"Virtual Office Hours" provide an opportunity for instructors
         to interact in real-time with students once a week on
-        questions about material covered the Capstone projects. Google Hangout on the
+        questions about material covered the Capstone projects. Google Hangout on
         Air and YouTube are used as
-        the means to engage with students. Google Handout
+        the means to engage with students. Google Hangout
         automatically records the office hour discussions, which are
         then uploaded to the MoCCA Capstone project website so students can view
         them offline if they can't make it to the live
-        events. Likewise, any questions post to the discussion forum
+        events. Likewise, any questions posted to the discussion forum
         on <a
         href="https://class.coursera.org/androidcapstone-001/forum/list?forum_id=8"
         title="Link:
@@ -179,11 +179,11 @@ The course staff will endeavor to reply to thoughtful technical questions or con
 
       <p>Please do not use public source code repositories (e.g., the
         freely available GitHub accounts) to store your solutions to
-        the programming assignments. Publically available repositories
+        the programming assignments. Publicly available repositories
         encourage students to copy each others work, which is a
-        violation fo the Coursera code of conduct that does not allow
+        violation of the Coursera code of conduct that does not allow
         students to share work unless explicitly instructed by course
-        policies.  After the course is over students are welcome to release their code publically.
+        policies.  After the course is over students are welcome to release their code publicly.
       </p>
     </li> 
 
@@ -202,7 +202,7 @@ Each student's project will be publicized in some type of Capstone gallery web s
 
 <li><b>What tools, programming languages, and IDEs should be used to implement the project?</b>
 <p>
-The tools, languages, and IDEs should be the same as what you used in the past MOOCs. You can directly use each IDE that you have already setup for each course or combine them into a single Eclipse install. You should already have a JDK installed that was used for all three courses. Setting up a single Eclipse install that combines everything is optional and not needed to complete this project (although it can be helpful -- depending on your preferred way of working). You're also welcome to use whatever version of Android and Spring they'd like since no one else has to built the app from scratch except its developer.
+The tools, languages, and IDEs should be the same as what you used in the past MOOCs. You can directly use each IDE that you have already setup for each course or combine them into a single Eclipse install. You should already have a JDK installed that was used for all three courses. Setting up a single Eclipse install that combines everything is optional and not needed to complete this project (although it can be helpful -- depending on your preferred way of working). You're also welcome to use whatever version of Android and Spring they'd like since no one else has to build the app from scratch except its developer.
 </p>
 
 <li><b>What is a "Gift Chain" and what are some options for designing this entity?</b>
