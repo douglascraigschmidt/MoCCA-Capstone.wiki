@@ -285,7 +285,7 @@ Of the several hundred thousand students who enrolled starting in the 1st MOOC i
 </p>
 </li>
 
-<li><b>Will there be any skeletons with "TODO" blocks that students can complete?</b>
+<li><b>Will there be any skeletons with "TODO" blocks or UI templates for each project that students can complete?</b>
 <p>
 No, the intent of the MoCCA Capstone is to give students a chance to develop mobile cloud computing applications from the ground up.
 </p>
