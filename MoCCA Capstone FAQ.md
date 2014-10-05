@@ -303,5 +303,9 @@ No, please don't put any information into the submission indicating who the auth
 </p>
 </li>
 
-
+<li><b>Can students work on more than one Capstone project and submit multiple projects for peer assessment?</b>
+<p>
+Students are welcome to work on one or more Capstone project, but can only submit one to avoid creating excessive work for peer assessors.
+</p>
+</li>
 </ol> 
