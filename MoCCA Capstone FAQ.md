@@ -300,7 +300,7 @@ No, they are all intended to be roughly the same degree of difficulty, though yo
 
 <li><b>Should the project submissions identify who the authors is?</b>
 <p>
-No, please don't put any information into the submission indicating who the author is to preserve anonymity for the peer assessment process.  Naturally, once the course is done you can update this information to identify who the authors is.
+No, please don't put any information into the submission indicating who the author is to preserve anonymity for the peer assessment process.  If you need a quasi-unique package name please use something like "org.coursera.androidcapstone." Naturally, once the course is done you can update this information to identify who the authors is.
 </p>
 </li>
 
