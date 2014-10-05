@@ -276,7 +276,7 @@ Students are welcome to use cloud computing resources for their project or they 
 
 <li><b>When do students need to choose one of the projects?</b>
 <p>
-You're welcome to choose the project at any point, as long as you meet the submission deadline for the Mid-term Assessment (Activity #1).  Naturally, the sooner you start, the sooner you'll know the right questions to ask, etc.
+You're welcome to choose the project at any point, as long as you meet the submission deadline for the Mid-term Assessment and Feedback Activity #1. Naturally, the sooner you start, the sooner you'll know the right questions to ask, etc.
 </p>
 </li>
 
