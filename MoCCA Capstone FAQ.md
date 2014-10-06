@@ -270,7 +270,7 @@ It's fine to reuse code provided in previous MOOCs in the MoCCA Specialization, 
 
 <li><b>Do students need to purchase cloud storage/computing for this course?</b>
 <p>
-Students are welcome to use cloud computing resources for their project or they can just do it entirely on their local hosts.
+Students are welcome to use cloud computing resources for their project or they can just do it entirely on their local hosts. Naturally, it should be possible for services to run in the cloud, but for testing purposes it's fine to do everything on a local host.
 </p>
 </li>
 
