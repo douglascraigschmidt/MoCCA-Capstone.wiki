@@ -336,4 +336,11 @@ No, please do <em>not</em> do this - it is a violation of the Coursera Honor Cod
 </p>
 </li>
 
+<li><b>Are students all allowed to use images to show a movie or use the images result from a Google Search, Amazon result, IMDb or another source?</b>
+<p>
+Please do <em>not</em> use any copyright protected clips that are NOT clearly licensed for ANY kind of use that Coursera (or Amazon or Google) might use it for.
+</p>
+</li>
+
+
 </ol> 
