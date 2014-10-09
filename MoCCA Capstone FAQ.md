@@ -324,10 +324,15 @@ Students must work individually on their projects.  They are welcome to use thei
 
 <li><b>Will Google help/sponsor any/all Capstone projects?</b>
 <p>
-
 Google has agreed to offer a number of incentives for participants in the Mobile Cloud Computing with Android capstone. These include Nexus 7 tablets for the top 30 apps and feedback from a Google Android engineer for the top 12 apps. These 12 apps will also have the opportunity to be featured in the Google Play homepage on both the mobile app and the website. The top 30 apps will consist of the top 10 apps from each project (Potlatch, Mutibo, and Symptoms Management). They will be chosen in part from your grade on the Final peer assessment assignment. We are also considering adding a factor that is based on a broader vote by your peers. Details on any voting process will be provided during the Final project evaluation period. Finally, a team of Google and/or Coursera judges will consider all factors and make a final selection.<p>
 
 Any learners interested in being featured in the Google Play store must comply with Google's Android quality standards outlined here. If you'd like to be considered for this opportunity, please make sure your app complies with these guidelines. Instructors will not be in a position to clarify the Google guidelines, so study those guidelines carefully. Upon the conclusion of the final project, Google will provide feedback within several weeks to the top 12 apps, outlining the changes necessary to be considered for feature in the Google Play store. Learners will then have an additional opportunity to iterate on their apps (based on this feedback) before being reviewed again by the Google team for feature in the Google Play store. While feedback from a Google developer for the top 12 apps is guaranteed, being featured in the Play store is not. The final decision will be made based on communications between the learner and the Google team. There is also the possibility for one or some of these apps to be featured in either the Android or Google Developers blog.
+</p>
+</li>
+
+<li><b>Are students all allowed to publish their apps in Google Play before the end of the course?</b>
+<p>
+No, please do <em>not</em> do this - it is a violation of the Coursera Honor Code.
 </p>
 </li>
 
