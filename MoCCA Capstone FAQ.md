@@ -199,9 +199,9 @@ Each student's project will be publicized in some type of Capstone gallery web s
 </p>
 </li>
 
-<li><b>What tools, programming languages, and IDEs should be used to implement the project?</b>
+<li><b>What programming languages and middleware should be used to implement the project?</b>
 <p>
-The tools, languages, and IDEs should be the same as what you used in the past MOOCs. You can directly use each IDE that you have already setup for each course or combine them into a single Eclipse install. You should already have a JDK installed that was used for all three courses. Setting up a single Eclipse install that combines everything is optional and not needed to complete this project (although it can be helpful -- depending on your preferred way of working). You're also welcome to use whatever version of Android and Spring they'd like since no one else has to build the app from scratch except its developer.
+The programming language (Java) and middleware (Android and Spring) should be the same as what you used in the past MOOCs. You can use each IDE that you have already setup for each course, combine them into a single Eclipse install, or use a different IDE (e.g., Android Studio or Intellij instead of Eclipse). You should already have a JDK installed that was used for all three courses. Setting up a single Eclipse install that combines everything is optional and not needed to complete this project (although it can be helpful -- depending on your preferred way of working). You're also welcome to use whatever version of Android and Spring they'd like since no one else has to build the app from scratch except its developer.
 </p>
 
 <li><b>What is a "Gift Chain" and what are some options for designing this entity?</b>
