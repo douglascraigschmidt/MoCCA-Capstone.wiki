@@ -318,7 +318,7 @@ Students are welcome to name their apps whatever they'd like, but their submissi
 
 <li><b>Are students allowed to work in teams or leverage work done by others in their solutions?</b>
 <p>
-Students must work individually on their projects.  They are welcome to use their solutions to assignments in earlier MOOCs in the Specialization, example code provided by the instructors and course staff, or preexisting work (e.g., 3rd party libraries) that's licensed for reuse. However, it's a violation of the Honor Code to get help from others for code or design artifacts created specifically for the Capstone project, including things like logos, bars, pictures, etc.
+Students must work individually on their projects.  They are welcome to use their solutions to assignments in earlier MOOCs in the Specialization, example code provided by the instructors and course staff, or preexisting work (e.g., 3rd party libraries) that's licensed for reuse, as long as it's clear where all the code written by others besides each student is taken from. However, it's a violation of the Honor Code to get help from others for code or design artifacts created specifically for the Capstone project, including things like logos, bars, pictures, etc.
 </p>
 </li>
 
