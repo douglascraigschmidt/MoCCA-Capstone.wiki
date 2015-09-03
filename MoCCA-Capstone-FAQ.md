@@ -1,6 +1,8 @@
 <OL>
 <li><b>Who will define the projects implemented in the Capstone Projects Course?</b>
-<p>Students will choose <em>one</em> project from a menu of several projects available <A HREF="https://github.com/douglascraigschmidt/MoCCA-Capstone/tree/master/projects">here</A> that the instructors have defined. The reasons for this approach are to (1) enhance the consistency of the projects with respect to their difficulty, (2) ensure a critical mass of students for each project who can serve as peer assessors, and (3) avoid complex legal issues associated with intellectual property.  Each project will involve elements of each MOOC in the Specialization, i.e., (1) user-facing portions of Android, (2) concurrency and services on Android, and (3) cloud services.  At the mid-point and end of the course students will submit deliverables (outlined <A HREF="https://class.coursera.org/androidcapstone-001/wiki/GradingandLogistics">here</a>) for peer assessment. Students will own the copyright on their solutions (which must be completed individually, rather than as part of a team).  However, all student solutions must be available in open-source format <em>at the very end of the course</em> to enable peer assessment.  Prior to that time, however, the source code should reside in a private repository to avoid violating the Coursera Honor Code.
+<p>Students will choose <em>one</em> project from a menu of several projects available <A HREF="https://github.com/douglascraigschmidt/MoCCA-Capstone/tree/master/projects">here</A> that the instructors have defined. The reasons for this approach are to (1) enhance the consistency of the projects with respect to their difficulty, (2) ensure a critical mass of students for each project who can serve as peer assessors, and (3) avoid complex legal issues associated with intellectual property.  Each project will involve elements of each MOOC in the Specialization, i.e., (1) user-facing portions of Android, (2) concurrency and services on Android, and (3) cloud services.  At the mid-point and end of the course students will submit deliverables 
+<!-- (outlined <A HREF="https://class.coursera.org/androidcapstone-001/wiki/GradingandLogistics">here</a>) -->
+for peer assessment. Students will own the copyright on their solutions (which must be completed individually, rather than as part of a team).  However, all student solutions must be available in open-source format <em>at the very end of the course</em> to enable peer assessment.  Prior to that time, however, the source code should reside in a private repository to avoid violating the Coursera Honor Code.
 </p>
 </li>
 
@@ -63,29 +65,10 @@ The course staff will endeavor to reply to thoughtful technical questions or con
 
     <li> <b>Who is eligible to take the Capstone project course?</b>
 
-      <p>Like all Coursera Specializations, the Capstone project
-        course is only available to students who take the Signature
-        Track for the preceding three MOOCs in the
-        Specialization. Moreover, for this first offering of the
-        Mobile Cloud Computing with Android (MoCCA) Specialization
-        only students in the Signature Track who receive a "Verified
-        Certificate with Distinction" in all preceding MOOCs are
-        eligible to enroll in the Capstone project course. We may
-        remove this restriction in future offerings of the MoCCA
-        Specialization, after we have a better understanding of what's
-        required to successfully complete the Capstone project
-        course. Even if you didn't attain a Verified Certificate with
-        Distinction in Professor Porter's 1st MOOC in the
-        Specialization, you are still welcome to attempt a Verified
-        Certificate with Distinction in the 2nd and 3rd MOOCs in the
-        Specialization. If you succeed in attaining the Verified
-        Certificates with Distinction in these two MOOC all you'll need
-        to do is take Professor Porter's 1st MOOC when it's offered
-        next, at which point you'll be eligible to take the next
-        offering of the Capstone project course (i.e., not the one
-        that's starts in October 2014, but the next one after that)
-        once you'll successfully attain a Verified Certificate with
-        Distinction in all three MOOCs.
+      <p>Like other Coursera Specializations, the Capstone project
+        course is only available to students who receive a Verified Certificate in the Signature
+        Track for the preceding MOOCs in the Mobile Cloud Computing with Android (MoCCA)
+        Specialization. 
       </p>
     </li> 
 
@@ -102,7 +85,7 @@ The course staff will endeavor to reply to thoughtful technical questions or con
 
     <li><b>What is the schedule for the course?</b>
 
-      <p>The Capstone starts the week of Oct 5th, runs eight weeks (with some extra time at the end for peer assessments), and includes two assessment/feedback activities. The first activity will open the week of October 12th, will be due for submission on October 26th, and will have an evaluation date of November 2nd. The first activity will be evaluated by other students using peer assessment, with the goal of ensuring that each student has an acceptable project design and implementation plan. The second activity will open the week of November 2nd, will be due for submission on November 30th, and will have an evaluation date of December 12th. The goal of this second activity is to ensue that each student has a working project. Each student will select one Capstone project specification to implement from the list provided by the instructors. We'll also have periodic "virtual office hours,"
+      <p>The Capstone starts the week of September 16th, runs eight weeks (with some extra time at the end for peer assessments), and includes two assessment/feedback activities. <!-- The first activity will open the week of October 12th, will be due for submission on October 26th, and will have an evaluation date of November 2nd.--> The first activity will be evaluated by other students using peer assessment, with the goal of ensuring that each student has an acceptable project design and implementation plan. <!--The second activity will open the week of November 2nd, will be due for submission on November 30th, and will have an evaluation date of December 12th. ->> The goal of this second activity is to ensure that each student has a working project. Each student will select one Capstone project specification to implement from the list provided by the instructors. We'll also have periodic "virtual office hours,"
         where the Course instructors will answer questions from students and lead impromptu
         discussions with students live via Google Hangout and
         YouTube. All these virtual office hours will also be recorded
@@ -131,20 +114,6 @@ The course staff will endeavor to reply to thoughtful technical questions or con
     </li> 
 
   
-    <li><b>How can students help improve the
-        form and content of the Capstone project?</b>
-
-      <p>Please leave your constructive comments and suggestions for
-        improving the content of the video lectures in the discussion
-        forum entitled <a 
-        href="https://class.coursera.org/androidcapstone-001/forum/list?forum_id=10012">Suggestions
-        for Improvement</a>. Although
-        there may not be time to address these comments for this
-        offering of the Capstone project course, we'll consider them for future
-        offerings.       </p>
-    </li> 
-
-
     <li><b>How many hours per week will be required for the Capstone project
         course?</b>
 
@@ -176,7 +145,7 @@ The course staff will endeavor to reply to thoughtful technical questions or con
     <li><b>Can students use public source code repositories to store
         their solutions to the programming assignments?</b>
 
-      <p>Please do not use public source code repositories (e.g., the
+      <p>Please do <EM>not</EM> use public source code repositories (e.g., the
         freely available GitHub accounts) to store your solutions to
         the programming assignments. Publicly available repositories
         encourage students to copy each others work, which is a
@@ -195,7 +164,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 
 <li><b>How will student projects be publicized?</b>
 <p>
-Each student's project will be publicized in some type of Capstone gallery web site. We envision creating a web page template fashioned on existing app stores displaying key project information and an embedded video of the project. Instructors, students, and possibly the general public will be able to vote for their favorite projects.  We will use this information as input when determining prize awards, possibly in conjunction with participating companies.  The details of this gallery are still a work-in-progress by Coursera, so expect more information when the course is close to completing.
+Each student's project will hopefully be publicized in some type of Capstone gallery web site. We envision creating a web page template fashioned on existing app stores displaying key project information and an embedded video of the project. Instructors, students, and possibly the general public will be able to vote for their favorite projects.  We will use this information as input when determining prize awards, possibly in conjunction with participating companies.  The details of this gallery are still a work-in-progress by Coursera, so expect more information when the course is close to completing.
 </p>
 </li>
 
@@ -204,39 +173,13 @@ Each student's project will be publicized in some type of Capstone gallery web s
 The programming language (Java) and middleware (Android and Spring) should be the same as what you used in the past MOOCs. You can use each IDE that you have already setup for each course, combine them into a single Eclipse install, or use a different IDE (e.g., Android Studio or Intellij instead of Eclipse). You should already have a JDK installed that was used for all three courses. Setting up a single Eclipse install that combines everything is optional and not needed to complete this project (although it can be helpful -- depending on your preferred way of working). You're also welcome to use whatever version of Android and Spring they'd like since no one else has to build the app from scratch except its developer.
 </p>
 
-<li><b>What is a "Gift Chain" and what are some options for designing this entity?</b>
-<p>
-
-One way (though by no means the only way) to think about a "Gift Chain" is to use Coursera forum threads as the model for Gift Chains and forum posts as the model for Gifts. Given this model, the following assumptions may help to simplify/solidify your design:
-
-<ul>
-<li>A Gift will always be part of exactly one Gift Chain, either a Gift Chain that it starts (e.g. it is the first Gift in the Chain) or an existing Gift Chain (e.g., a forum post is in one thread).
-
-<li>A Gift cannot be moved between Gift Chains (e.g., you don't have to implement functionality equivalent to moving a Gift to another forum thread).
-
-<li>If you create a Gift while viewing the list of Gift Chains, the Gift automatically creates a new Gift Chain (e.g., if you create a forum post outside of a specific thread, it starts a new thread).
-
-<li>If you create a Gift while viewing a specific Gift Chain, the Gift is automatically added to that Gift Chain (e.g., if you create a forum post inside of a specific thread, the post is attached to that thread).
-
-<li>If a Gift Chain was deleted, all of its Gifts would be deleted too and not accessible (e.g., if a forum thread is deleted, all of the linked posts are deleted too).
-</ul>
-
-You don't have to do things this way, but it is one way to narrow down the list of possible solutions.</p>
-</li><p>
-
 <li><b>What sorts of questions and topics are allowed on the discussion forms?</b>
 <p>
 In general, it's fine to discuss topics like installation issues, tools, platforms, and design topics on the discussion forums.  As usual, however, please don't post Java code from your project. </p>
 </li>
-
-<li><b>Is it necessary to use @ElementCollection in the Potlatch application?</b>
-<p>
-@ElementCollection is not required to implement the spec for the Potlatch project. You are welcome to use it, but it is not necessary. Using @ElementCollection may be more a more or less efficient approach depending on the length of gift chains, read vs. write ratio, etc. </p>
-</li>
-
 <li><b>Where can we learn how to use Retrofit?</b>
 <p>
-The Retrofit lecture is available <A HREF="https://class.coursera.org/mobilecloud-001/lecture/83">here</a>. That lecture contains all of the knowledge that you should need to use Retrofit for the Potlatch application. Based on that lecture and the examples you should have what you need to build a client for Potlatch. Please note, however, that you don't need to use Retrofit to implement your client if you'd prefer to use a different solution. </p>
+The Retrofit lecture is available <A HREF="https://class.coursera.org/mobilecloud-001/lecture/83">here</a>. That lecture contains all of the knowledge that you should need to use Retrofit. Based on that lecture and the examples you should have what you need to build a client using Retrofit. Please note, however, that you don't need to use Retrofit to implement your client if you'd prefer to use a different solution. </p>
 </li>
 
 <li><b>What level of detail should be used for the design documents for the midpoint evaluation?</b>
@@ -264,7 +207,7 @@ If the Mid-point Assessment document is incomplete, vague, contradictory, etc., 
 
 <li><b>Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?</b>
 <p>
-It's fine to reuse code provided in previous MOOCs in the MoCCA Specialization, including (but not limited to) the iRemember project, the video-service project, or the various examples provided in GitHub repositories associated with the previous MOOCs.
+It's fine to reuse code provided in previous MOOCs in the MoCCA Specialization, including the various examples provided in GitHub repositories associated with the previous MOOCs.
 </p>
 </li>
 
@@ -277,12 +220,6 @@ Students are welcome to use cloud computing resources for their project or they 
 <li><b>When do students need to choose one of the projects?</b>
 <p>
 You're welcome to choose the project at any point, as long as you meet the submission deadline for the Mid-term Assessment and Feedback Activity #1. Naturally, the sooner you start, the sooner you'll know the right questions to ask, etc.
-</p>
-</li>
-
-<li><b>What are the statistics for the MoCCA Capstone?</b>
-<p>
-Of the several hundred thousand students who enrolled starting in the 1st MOOC in the MoCCA Specialization, ~1,300 received a Verified Certificate with Distinction, making them eligible for the Capstone.  We expect ~1,000 will participate in the Capstone.
 </p>
 </li>
 
@@ -310,7 +247,7 @@ Students are welcome to work on one or more Capstone project, but can only submi
 </p>
 </li>
 
-<li><b>Are students supposed to stick with the default names for the projects (Potlach/Multibo/Symptom Management) in their apps?</b>
+<li><b>Are students supposed to stick with the default names for the projects in their apps?</b>
 <p>
 Students are welcome to name their apps whatever they'd like, but their submissions need to make it clear which project specification they implement.
 </p>
@@ -322,6 +259,7 @@ Students must work individually on their projects.  They are welcome to use thei
 </p>
 </li>
 
+<!--
 <li><b>Will Google help/sponsor any/all Capstone projects?</b>
 <p>
 Google has agreed to offer a number of incentives for participants in the Mobile Cloud Computing with Android capstone. These include Nexus 7 tablets for the top 30 apps and feedback from a Google Android engineer for the top 12 apps. These 12 apps will also have the opportunity to be featured in the Google Play homepage on both the mobile app and the website. The top 30 apps will consist of the top 10 apps from each project (Potlatch, Mutibo, and Symptoms Management). They will be chosen in part from your grade on the Final peer assessment assignment. We are also considering adding a factor that is based on a broader vote by your peers. Details on any voting process will be provided during the Final project evaluation period. Finally, a team of Google and/or Coursera judges will consider all factors and make a final selection.<p>
@@ -329,6 +267,7 @@ Google has agreed to offer a number of incentives for participants in the Mobile
 Any learners interested in being featured in the Google Play store must comply with Google's Android quality standards outlined <a href="http://developer.android.com/distribute/essentials/quality/core.html">here</a>. If you'd like to be considered for this opportunity, please make sure your app complies with these guidelines. Instructors will not be in a position to clarify the Google guidelines, so study those guidelines carefully. Upon the conclusion of the final project, Google will provide feedback within several weeks to the top 12 apps, outlining the changes necessary to be considered for feature in the Google Play store. Learners will then have an additional opportunity to iterate on their apps (based on this feedback) before being reviewed again by the Google team for feature in the Google Play store. While feedback from a Google developer for the top 12 apps is guaranteed, being featured in the Play store is not. The final decision will be made based on communications between the learner and the Google team. There is also the possibility for one or some of these apps to be featured in either the Android or Google Developers blog.
 </p>
 </li>
+-->
 
 <li><b>Are students all allowed to publish their apps in Google Play before the end of the course?</b>
 <p>
