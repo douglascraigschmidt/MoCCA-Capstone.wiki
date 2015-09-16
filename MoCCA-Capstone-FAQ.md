@@ -223,9 +223,9 @@ You're welcome to choose the project at any point, as long as you meet the submi
 </p>
 </li>
 
-<li><b>Will there be any skeletons with "TODO" blocks or UI templates for each project that students can complete?</b>
+<li><b>Will there be any design document template or skeletons with "TODO" blocks for each project that students can complete?</b>
 <p>
-No, the intent of the MoCCA Capstone is to give students a chance to develop mobile cloud computing applications from the ground up.
+No, the intent of the MoCCA Capstone is to give students a chance to develop mobile cloud computing applications from the ground up.  You're free to follow any approach you see fit, as long as it meets the requirements.
 </p>
 </li>
 
