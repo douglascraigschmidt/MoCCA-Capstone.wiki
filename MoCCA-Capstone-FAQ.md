@@ -281,5 +281,9 @@ Please do <em>not</em> use any copyright protected clips that are NOT clearly li
 </p>
 </li>
 
-
+<li><b>Will the project specifications change at all after they are first released?</b>
+<p>
+The project specifications may change a bit to resolve ambiguities identified after they are first released, which is consistent with real-world software project specifications that often evolve once the customer requirements are reviewed more thoroughly with the development team.  Students will be notified via the discussion forums if changes occur, so please keep an eye on the discussion forums related to each project for any changes.
+</p>
+</li>
 </ol> 
